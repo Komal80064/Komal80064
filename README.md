@@ -13,7 +13,7 @@
   <a href="mailto:panwarkomal2003@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME">
+  <a href="https://leetcode.com/u/komal_panwar">
     <img src="https://img.shields.io/badge/LeetCode-200+_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
   </a>
 </p>
@@ -43,7 +43,7 @@ Manage tasks, projects, deadlines and progress in one place.
 - Browser push notifications for task reminders
 
 **Stack:** `React` `Express` `MongoDB` `JWT`
-**🔗 [Live Demo](YOUR_TASKFLOW_LIVE_LINK)** | **💻 [Source Code](https://github.com/Komal80064/TaskFlow)**
+**🔗 [Live Demo](https://taskflow-three-ashen-23.vercel.app)** | **💻 [Source Code](https://github.com/Komal80064/TaskFlow)**
 
 ---
 
