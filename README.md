@@ -1,76 +1,85 @@
-# Hi, I'm Komal Panwar 👋
+<h1 align="center">Hi, I'm Komal Panwar 👋</h1>
 
-### Full Stack Developer | BTech IT Student
+<h3 align="center">Full Stack Developer (MERN) | B.Tech IT Student | Open to Internships</h3>
 
-I’m an Information Technology student passionate about building **modern, responsive, and real-world web applications**.
+<p align="center">
+  I build full-stack web apps with React, Node.js and MongoDB, including an AI platform with a microservices backend.
+</p>
 
-I enjoy working across the stack — from creating clean and interactive **React.js interfaces** to building **REST APIs, authentication systems, and MongoDB-backed applications** with Node.js and Express.js.
-
-Currently, I'm focused on strengthening my full-stack development skills and looking for opportunities to gain **real-world development experience**.
+<p align="center">
+  <a href="https://www.linkedin.com/in/komal-panwar800">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:panwarkomal2003@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME">
+    <img src="https://img.shields.io/badge/LeetCode-200+_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-## 🚀 About Me
+## 🚀 Featured Projects
 
-* 🎓 BTech in Information Technology
-* 💻 Full Stack Developer
-* ⚛️ Building applications with React.js
-* 🌐 Working with Node.js & Express.js
-* 🗄️ Learning and building with MongoDB
-* 🔐 Interested in authentication, APIs & backend development
-* 📱 Interested in responsive and user-friendly UI
-* 🚀 Currently building and improving real-world projects
-* 💼 Open to internship opportunities
+### 🤖 [FresherAI](https://github.com/Komal80064/FresherAI) | AI-Powered Career Preparation Platform
+AI mock interviews (Technical + HR), resume scoring and personalized career roadmaps for students and freshers.
+
+- Microservices backend: API gateway + auth, resume, interview, roadmap and billing services
+- JWT authentication and Redis caching
+- AI workflows with LangChain, LangGraph and Groq (GPT-OSS-120B)
+- Razorpay (test mode) payments and YouTube Data API for learning resources
+
+**Stack:** `React` `Node.js` `Express` `MongoDB` `Redis` `LangGraph` `Tailwind CSS`
+**🔗 [Live Demo](https://fresher-ai-rosy.vercel.app)** | **💻 [Source Code](https://github.com/Komal80064/FresherAI)**
+
+---
+
+### ✅ [TaskFlow](https://github.com/Komal80064/TaskFlow) | Full-Stack Task Management App
+Manage tasks, projects, deadlines and progress in one place.
+
+- Dashboard, Projects, Calendar and Analytics views
+- JWT auth with HTTP-only cookies and user-scoped data
+- Browser push notifications for task reminders
+
+**Stack:** `React` `Express` `MongoDB` `JWT`
+**🔗 [Live Demo](YOUR_TASKFLOW_LIVE_LINK)** | **💻 [Source Code](https://github.com/Komal80064/TaskFlow)**
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Frontend
+**Frontend**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite" />
-</p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,redux,tailwind,vite,angular,ionic" />
 
-### Backend & Database
+**Backend & Database**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
-</p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,redis" />
 
-### Programming & Tools
+**Languages & Tools**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,git,github,vscode,postman" />
-</p>
+<img src="https://skillicons.dev/icons?i=java,git,github,docker,postman,vercel,vscode" />
 
----
+**AI**
 
-
-## 🤝 Let's Connect
-
-<p>
-  <a href="https://www.linkedin.com/in/komal-panwar800">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:panwarkomal2003@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
-  </a>
-  <a href="https://github.com/Komal80064">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
-  </a>
-</p>
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
+![Groq](https://img.shields.io/badge/Groq_API-F55036?style=for-the-badge)
 
 ---
 
-## 💡 Developer Philosophy
+## 📌 Quick Facts
 
-> Build it. Break it. Understand it. Improve it.
-
-I believe the best way to learn development is by **building real projects, solving problems, and continuously improving**.
+- 🎓 B.Tech in Information Technology, GBPUAT Pantnagar (2024 - 2027)
+- 🧮 Solved 200+ DSA problems in Java
+- 💼 Web Development Intern at Merkur Gaming India (Angular + Ionic)
+- 🔍 Looking for **software development / full-stack internships**
 
 ---
 
-### ⭐ Thanks for visiting my profile!
+## 📫 Let's Connect
 
-Feel free to explore my repositories and connect with me.
+I'm open to internship opportunities. Reach out on [LinkedIn](https://www.linkedin.com/in/komal-panwar800) or [email](mailto:panwarkomal2003@gmail.com).
+
+<p align="center">⭐ Thanks for visiting! Feel free to explore my repositories.</p>
